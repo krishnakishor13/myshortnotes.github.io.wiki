@@ -13,7 +13,7 @@
 
 ## Assessment 2
 
-- ![XD-File](Screenshot 2022-01-19 at 11.59.02 PM)
+![](file:///Users/musubiappleidgmail.com/Desktop/Screenshot%202022-01-19%20at%2011.59.02%20PM.png)
 
 ## Assessment 3
 
