@@ -3,6 +3,8 @@
 - Link 2
 - Link 3
 
+***
+
 ## Assessment 1
 ```
 1. https://leetcode.com/problems/merge-two-sorted-lists/
@@ -11,9 +13,16 @@
 4. https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/
 ```
 
+***
+
 ## Assessment 2
 
 - Create a Responsive HTML design for the given XD file
+![XD FIle](Screenshot 2022-01-19 at 11.59.02 PM)
+
+
+***
+
 
 ## Assessment 3
 
@@ -37,3 +46,5 @@ _After swapping_
    * x = 10
 - Write a python program for finding the Palindrome of a number.
    * Eg. 13431 : 'PALINDROME'
+
+***
