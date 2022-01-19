@@ -11,6 +11,10 @@
 4. https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/
 ```
 
+## Assessment 2
+
+- [XD-File](movie-max-assessment.xd)
+
 ## Assessment 3
 
 _Common for DS and WD_
