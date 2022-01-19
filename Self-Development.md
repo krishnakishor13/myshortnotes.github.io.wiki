@@ -53,13 +53,13 @@ and also Store
 
 ```
 Action: 
-We'll create all the activities that are carried out on the particular page
+* We'll create all the activities that are carried out on the particular page
 Operation: 
-We'll define the operations on how the actions take place
+* We'll define the operations on how the actions take place
 Reducer: 
-Defines the state after performing each operation
+* Defines the state after performing each operation
 Selector: 
-Selects the particular items required for performing the actions.
+* Selects the particular items required for performing the actions.
 ```
 
 ```
