@@ -3,7 +3,8 @@
 
 ```
 I've added short notes for 
-* GitHub
-* Django
-* SD,GD Projects
+ GitHub
+ Django
+ SD, GD Projects
 ``` 
+_Happy Learning_
