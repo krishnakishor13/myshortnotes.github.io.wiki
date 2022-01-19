@@ -52,10 +52,14 @@ Redux: In the redux folder, we'll create the
 and also Store
 
 ```
-Action: We'll create all the activities that are carried out on the particular page <br>
-Operation: We'll define the operations on how the actions take place <br>
-Reducer: Defines the state after performing each operation <br>
-Selector: Selects the particular items required for performing the actions.
+Action: 
+We'll create all the activities that are carried out on the particular page
+Operation: 
+We'll define the operations on how the actions take place
+Reducer: 
+Defines the state after performing each operation
+Selector: 
+Selects the particular items required for performing the actions.
 ```
 
 ```
