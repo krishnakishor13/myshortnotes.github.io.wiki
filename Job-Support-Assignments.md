@@ -13,7 +13,7 @@
 
 ## Assessment 2
 
-- [XD-File](movie-max-assessment.xd)
+- ![XD-File](Screenshot 2022-01-19 at 11.59.02 PM)
 
 ## Assessment 3
 
