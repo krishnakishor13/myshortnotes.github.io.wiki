@@ -1,1 +1,1 @@
-By Krishnakishore with help from Suvo-gh
+By Krishnakishor with no e with help from [Suvo-gh](https://github.com/suvo-gh)
