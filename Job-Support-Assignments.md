@@ -18,7 +18,8 @@
 ## Assessment 2
 
 - Create a Responsive HTML design for the given XD file
-![XD FIle](https://drive.google.com/file/d/1fcsKp0eMx_GFqw-GEvVmz_yG_ytNVdVn/view?usp=sharing)
+
+![](https://drive.google.com/file/d/1fcsKp0eMx_GFqw-GEvVmz_yG_ytNVdVn/view?usp=sharing)
 
 
 ***
