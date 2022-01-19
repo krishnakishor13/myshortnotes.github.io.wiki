@@ -2,13 +2,16 @@
 
 > We use Django for API <br> React-Redux for front-end
 
-Step: 1. Choosing a project
-Step: 2. QuickStart App
-Step: 3. Designing
-Step: 4. Django API
-Step: 5. Frontend
-Step: 6. Testing and Debugging
-Step: 7. Deployment of project
+```
+**Step: 1.** Choosing a project
+**Step: 2.** QuickStart App
+**Step: 3.** Designing
+**Step: 4.** Django API
+**Step: 5.** Frontend
+**Step: 6.** Testing and Debugging
+**Step: 7.** Deployment of project
+
+```
 
 Useful Links:
 (QuickStartApp Repository Link) https://github.com/Tech-i-s/techis-wd-forum-django-react.git
