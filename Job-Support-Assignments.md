@@ -18,7 +18,7 @@
 ## Assessment 2
 
 - Create a Responsive HTML design for the given XD file
-![XD FIle](Screenshot 2022-01-19 at 11.59.02 PM)
+![XD FIle](https://drive.google.com/file/d/1fcsKp0eMx_GFqw-GEvVmz_yG_ytNVdVn/view?usp=sharing)
 
 
 ***
