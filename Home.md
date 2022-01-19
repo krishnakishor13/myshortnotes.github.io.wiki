@@ -1,1 +1,2 @@
-Welcome to the krishnakishor13.github.io wiki!
+## Short notes 
+** Short notes help people to understand things easily 
