@@ -13,7 +13,7 @@
 
 ## Assessment 2
 
-![](file:///Users/musubiappleidgmail.com/Desktop/Screenshot%202022-01-19%20at%2011.59.02%20PM.png)
+- Create a Responsive HTML design for the given XD file
 
 ## Assessment 3
 
