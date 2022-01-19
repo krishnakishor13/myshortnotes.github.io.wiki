@@ -3,6 +3,14 @@
 - Link 2
 - Link 3
 
+## Assessment 1
+```
+1. https://leetcode.com/problems/merge-two-sorted-lists/
+2. https://leetcode.com/problems/number-of-1-bits/
+3. https://leetcode.com/problems/final-value-of-variable-after-performing-operations/
+4. https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/
+```
+
 ## Assessment 3
 
 _Common for DS and WD_
