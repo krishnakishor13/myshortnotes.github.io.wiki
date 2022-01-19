@@ -1,4 +1,4 @@
-# GitHub Codes
+# Useful GitHub Codes
 
 
 _Initialising Local Repository_
