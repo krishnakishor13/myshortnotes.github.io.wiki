@@ -1,4 +1,4 @@
-# Self Development project Notes
+# Self Development and Group Development project Notes
 
 > We use Django for API <br> React-Redux for front-end
 
@@ -51,10 +51,12 @@ Redux: In the redux folder, we'll create the
 * Selector
 and also Store
 
-Action: We'll create all the activities that are carried out on the particular page
-Operation: We'll define the operations on how the actions take place
-Reducer: Defines the state after performing each operation
+```
+Action: We'll create all the activities that are carried out on the particular page <br>
+Operation: We'll define the operations on how the actions take place <br>
+Reducer: Defines the state after performing each operation <br>
 Selector: Selects the particular items required for performing the actions.
+```
 
 ```
 API.js
