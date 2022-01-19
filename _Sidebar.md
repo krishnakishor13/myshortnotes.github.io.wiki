@@ -1,4 +1,6 @@
 ## Index
 * [SD-GD Notes](https://github.com/krishnakishor13/krishnakishor13.github.io/wiki/Self-Development)
 * [GitHub Notes](https://github.com/krishnakishor13/krishnakishor13.github.io/wiki/Github)
-* [Django Notes]()
+* [Django Notes](https://github.com/krishnakishor13/myshortnotes.github.io/wiki/Django-Notes)
+* [React Useful Links]()
+* [Job Support Assignments]()
