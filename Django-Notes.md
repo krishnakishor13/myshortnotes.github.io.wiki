@@ -57,7 +57,7 @@ _Create super User_
 ```
 Developed as a shortcut for common usage patterns.
  Take common idioms and patterns found in view development and abstract them to quickly write common 
-views of data without having to repeat it 
+ views of data without having to repeat it 
 
 ```
 
