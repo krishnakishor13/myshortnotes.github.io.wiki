@@ -1,1 +1,1 @@
-By [Krishnakishor](https://github.com/krishnakishor13) [![GitHub followers](https://img.shields.io/github/followers/krishnakishor13?label=Follow&style=social)](https://github.com/krishnakishor13/?tab=follow) with no e with help from [Suvo-gh](https://github.com/suvo-gh)
+By [Krishnakishor](https://github.com/krishnakishor13) [![GitHub followers](https://img.shields.io/github/followers/krishnakishor13?label=Follow&style=social)](https://github.com/krishnakishor13/?tab=follow)
